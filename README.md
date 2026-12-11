@@ -25,7 +25,7 @@ Pin the current immutable release:
 ```json
 {
   "dependencies": {
-    "@hraness/ui": "https://github.com/hraness/ui/releases/download/v0.5.29/hraness-ui-0.5.29.tgz"
+    "@hraness/ui": "https://github.com/vaportown/ui/releases/download/v0.5.29/hraness-ui-0.5.29.tgz"
   }
 }
 ```
